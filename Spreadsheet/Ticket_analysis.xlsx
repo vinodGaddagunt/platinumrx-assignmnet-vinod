@@ -1,0 +1,10 @@
+| ticket_id   | created_at          | closed_at           | outlet_id    | cms_id      |
+| ----------- | ------------------- | ------------------- | ------------ | ----------- |
+| isu-sjd-457 | 2021-08-19 16:45:43 | 2021-08-22 12:33:32 | wrqy-juv-978 | vew-iuvd-12 |
+| qer-fal-092 | 2021-08-21 11:09:22 | 2021-08-21 17:13:45 | 8woh-k3u-23b | qwe-rty-34  |
+
+
+| cms_id      | feedback_at         | feedback_rating | ticket_created_at                  |
+| ----------- | ------------------- | --------------- | -----------------                  |
+| vew-iuvd-12 | 2021-08-21 13:26:48 | 3               | =VLOOKUP(A2, ticket!E:B, 2, FALSE) |
+| qwe-rty-34  | 2021-08-21 14:00:00 | 5               | =VLOOKUP(A3, ticket!E:B, 2, FALSE) |
